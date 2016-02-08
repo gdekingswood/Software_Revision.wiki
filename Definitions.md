@@ -1,0 +1,1 @@
+Algorithm - a list of step by step instructions that, when followed solve a problem.
